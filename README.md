@@ -36,3 +36,7 @@ Aspiring Junior Data Analyst
 ## Project Screenshot
 
 "C:\Users\MD. YUSUF\Desktop\data analyst\Retail Sales Analysis.png"
+
+## Project Screenshot
+
+![Retail Sales Analysis](Retail%20Sales%20Analysis.png)
