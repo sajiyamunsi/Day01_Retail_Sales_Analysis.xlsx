@@ -36,3 +36,4 @@ Aspiring Junior Data Analyst
 ## Project Screenshot
 
 ![Retail Sales Analysis](Retail%20Sales%20Analysis.png)
+![Retail Sales Analysis](<Retail Sales Analysis.png>)
