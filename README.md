@@ -18,13 +18,13 @@ Created a basic Retail Sales dataset using Microsoft Excel.
 - Excel Tables
 - Basic Summary Formulas
 
-## Key Results
-- Total Orders: 15
-- Total Quantity: 49
-- Total Sales: ₹361,000
-- Average Sales: ₹24,066.67
-- Highest Sale: ₹90,000
-- Lowest Sale: ₹2,500
+## KPI	Correct Result
+Total Orders	15
+Total Quantity	40
+Total Sales	₹3,78,300
+Average Sales	₹25,220
+Highest Sale	₹90,000
+Lowest Sale	₹2,000
 
 ## Tool Used
 Microsoft Excel
