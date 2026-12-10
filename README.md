@@ -1,38 +1,52 @@
-
-# Day 01 - Retail Sales Analysis
+# Retail Sales Analysis – Excel Project
 
 ## Project Overview
-Created a basic Retail Sales dataset using Microsoft Excel.
+This project analyzes retail sales data using Microsoft Excel. The goal is to understand sales performance, compare product categories, and identify important business insights.
 
-## Dataset Details
-- 15 Orders
-- Products and Categories
-- Cities
-- Quantity
-- Sales
+## Tools Used
+- Microsoft Excel
+- Excel Formulas
+- Pivot-style Summary Analysis
+- Charts and Dashboard
 
-## Excel Skills Practiced
-- Workbook and Worksheet
-- Rows, Columns and Cells
-- Data Entry
-- Excel Tables
-- Basic Summary Formulas
+## Key Performance Indicators (KPIs)
 
-## KPI	Correct Result
-Total Orders	15
-Total Quantity	40
-Total Sales	₹3,78,300
-Average Sales	₹25,220
-Highest Sale	₹90,000
-Lowest Sale	₹2,000
+| KPI | Result |
+|---|---:|
+| Total Orders | 15 |
+| Total Quantity | 40 |
+| Total Sales | ₹3,78,300 |
+| Average Sales | ₹25,220 |
+| Highest Sale | ₹90,000 |
+| Lowest Sale | ₹2,000 |
 
-## Tool Used
-Microsoft Excel
+## Category-wise Sales
+
+| Category | Total Sales |
+|---|---:|
+| Electronics | ₹1,99,800 |
+| Accessories | ₹1,16,500 |
+| Furniture | ₹62,000 |
+
+## Excel Skills Used
+- Data Entry and Formatting
+- Multiplication Formula
+- SUM and SUMIF
+- COUNTA
+- AVERAGE
+- MAX and MIN
+- IF Function
+- Category-wise Sales Analysis
+- Charts and Dashboard Creation
+
+## Business Insights
+1. Electronics generated the highest revenue of ₹1,99,800.
+2. Accessories generated revenue of ₹1,16,500.
+3. Furniture generated the lowest revenue of ₹62,000.
+4. Total business revenue was ₹3,78,300.
+
+## Project Outcome
+Created an Excel sales dashboard to summarize business performance, compare categories, and communicate useful insights.
 
 ## Author
-Sajiya Shabbir Munsi
-Aspiring Junior Data Analyst
-
-## Project Screenshot
-
-![Retail Sales Analysis](<Retail Sales Analysis.png>)
+Data Analytics Learner
