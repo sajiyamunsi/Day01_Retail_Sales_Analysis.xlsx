@@ -50,3 +50,7 @@ Created an Excel sales dashboard to summarize business performance, compare cate
 
 ## Author
 Data Analytics Learner
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](Retail_Sales_Dashboard.png)
